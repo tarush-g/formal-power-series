@@ -1,6 +1,13 @@
 [package]
 name = "formal-power-series"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+description = "Finite and memoized univariate formal power series over commutative rings"
 
 [dependencies]
+num-traits = "0.2"
+num-rational = "0.4"
+num-bigint = "0.4"
+
+[dev-dependencies]
+proptest = { version = "=1.7.0", default-features = false, features = ["std"] }
